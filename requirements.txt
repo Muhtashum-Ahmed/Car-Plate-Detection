@@ -1,0 +1,7 @@
+# make a env 
+python -m venv .venv
+# use env
+.venv\Scripts\activate
+
+# all libraries
+pip install opencv-python pillow imagehash easyocr ultralytics
